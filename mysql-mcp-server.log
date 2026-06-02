@@ -1,0 +1,84 @@
+2026-05-07 13:37:45 INFO  c.c.m.McpServerApplication - Starting McpServerApplication v1.0-SNAPSHOT using Java 21.0.10 with PID 80743 (/Users/vivekpandey/Documents/Project/twdc/Mysql_mcp_server/target/mysql-mcp-server-1.0-SNAPSHOT.jar started by vivekpandey in /Users/vivekpandey/Documents/Project/twdc/Spark-FinOps)
+2026-05-07 13:37:45 INFO  c.c.m.McpServerApplication - The following 1 profile is active: "mcp"
+2026-05-07 13:37:45 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable tools capabilities, notification: true
+2026-05-07 13:37:45 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered tools: 5
+2026-05-07 13:37:45 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable resources capabilities, notification: true
+2026-05-07 13:37:45 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable prompts capabilities, notification: true
+2026-05-07 13:37:45 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered prompts: 6
+2026-05-07 13:37:45 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable completions capabilities
+2026-05-07 13:37:45 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered completions: 6
+2026-05-07 13:37:45 INFO  i.m.server.McpAsyncServer - Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=q-chat-plugin, version=1.0.0]
+2026-05-07 13:37:45 WARN  i.m.server.McpAsyncServer - Client requested unsupported protocol version: 2025-11-25, so the server will suggest the 2024-11-05 version instead
+2026-05-07 13:37:45 INFO  c.c.m.McpServerApplication - Started McpServerApplication in 0.839 seconds (process running for 1.054)
+2026-05-07 13:38:50 INFO  c.c.m.McpServerApplication - Starting McpServerApplication v1.0-SNAPSHOT using Java 21.0.10 with PID 80934 (/Users/vivekpandey/Documents/Project/twdc/Mysql_mcp_server/target/mysql-mcp-server-1.0-SNAPSHOT.jar started by vivekpandey in /Users/vivekpandey/Documents/Project/twdc/Spark-FinOps)
+2026-05-07 13:38:50 INFO  c.c.m.McpServerApplication - The following 1 profile is active: "mcp"
+2026-05-07 13:38:50 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable tools capabilities, notification: true
+2026-05-07 13:38:50 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered tools: 5
+2026-05-07 13:38:50 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable resources capabilities, notification: true
+2026-05-07 13:38:50 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable prompts capabilities, notification: true
+2026-05-07 13:38:50 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered prompts: 6
+2026-05-07 13:38:50 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable completions capabilities
+2026-05-07 13:38:50 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered completions: 6
+2026-05-07 13:38:51 INFO  i.m.server.McpAsyncServer - Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=q-chat-plugin, version=1.0.0]
+2026-05-07 13:38:51 WARN  i.m.server.McpAsyncServer - Client requested unsupported protocol version: 2025-11-25, so the server will suggest the 2024-11-05 version instead
+2026-05-07 13:38:51 INFO  c.c.m.McpServerApplication - Started McpServerApplication in 0.833 seconds (process running for 1.093)
+2026-05-07 13:38:51 INFO  c.c.m.McpServerApplication - Starting McpServerApplication v1.0-SNAPSHOT using Java 21.0.10 with PID 80947 (/Users/vivekpandey/Documents/Project/twdc/Mysql_mcp_server/target/mysql-mcp-server-1.0-SNAPSHOT.jar started by vivekpandey in /Users/vivekpandey/Documents/Project/twdc/Spark-FinOps)
+2026-05-07 13:38:51 INFO  c.c.m.McpServerApplication - The following 1 profile is active: "mcp"
+2026-05-07 13:38:51 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable tools capabilities, notification: true
+2026-05-07 13:38:51 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered tools: 5
+2026-05-07 13:38:51 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable resources capabilities, notification: true
+2026-05-07 13:38:51 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable prompts capabilities, notification: true
+2026-05-07 13:38:51 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered prompts: 6
+2026-05-07 13:38:51 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable completions capabilities
+2026-05-07 13:38:51 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered completions: 6
+2026-05-07 13:38:51 INFO  i.m.server.McpAsyncServer - Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=q-chat-plugin, version=1.0.0]
+2026-05-07 13:38:51 WARN  i.m.server.McpAsyncServer - Client requested unsupported protocol version: 2025-11-25, so the server will suggest the 2024-11-05 version instead
+2026-05-07 13:38:51 INFO  c.c.m.McpServerApplication - Started McpServerApplication in 0.704 seconds (process running for 0.903)
+2026-05-07 13:38:52 INFO  c.c.m.McpServerApplication - Starting McpServerApplication v1.0-SNAPSHOT using Java 21.0.10 with PID 80968 (/Users/vivekpandey/Documents/Project/twdc/Mysql_mcp_server/target/mysql-mcp-server-1.0-SNAPSHOT.jar started by vivekpandey in /Users/vivekpandey/Documents/Project/twdc/Spark-FinOps)
+2026-05-07 13:38:52 INFO  c.c.m.McpServerApplication - The following 1 profile is active: "mcp"
+2026-05-07 13:38:53 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable tools capabilities, notification: true
+2026-05-07 13:38:53 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered tools: 5
+2026-05-07 13:38:53 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable resources capabilities, notification: true
+2026-05-07 13:38:53 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable prompts capabilities, notification: true
+2026-05-07 13:38:53 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered prompts: 6
+2026-05-07 13:38:53 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable completions capabilities
+2026-05-07 13:38:53 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered completions: 6
+2026-05-07 13:38:53 INFO  i.m.server.McpAsyncServer - Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=q-chat-plugin, version=1.0.0]
+2026-05-07 13:38:53 WARN  i.m.server.McpAsyncServer - Client requested unsupported protocol version: 2025-11-25, so the server will suggest the 2024-11-05 version instead
+2026-05-07 13:38:53 INFO  c.c.m.McpServerApplication - Started McpServerApplication in 0.863 seconds (process running for 1.099)
+2026-05-07 13:48:36 INFO  c.c.m.McpServerApplication - Starting McpServerApplication v1.0-SNAPSHOT using Java 21.0.10 with PID 81457 (/Users/vivekpandey/Documents/Project/twdc/Mysql_mcp_server/target/mysql-mcp-server-1.0-SNAPSHOT.jar started by vivekpandey in /Users/vivekpandey/Documents/Project/twdc/Spark-FinOps)
+2026-05-07 13:48:36 INFO  c.c.m.McpServerApplication - The following 1 profile is active: "mcp"
+2026-05-07 13:48:36 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable tools capabilities, notification: true
+2026-05-07 13:48:36 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered tools: 5
+2026-05-07 13:48:36 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable resources capabilities, notification: true
+2026-05-07 13:48:36 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable prompts capabilities, notification: true
+2026-05-07 13:48:36 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered prompts: 6
+2026-05-07 13:48:36 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable completions capabilities
+2026-05-07 13:48:36 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered completions: 6
+2026-05-07 13:48:36 INFO  i.m.server.McpAsyncServer - Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=q-chat-plugin, version=1.0.0]
+2026-05-07 13:48:36 WARN  i.m.server.McpAsyncServer - Client requested unsupported protocol version: 2025-11-25, so the server will suggest the 2024-11-05 version instead
+2026-05-07 13:48:36 INFO  c.c.m.McpServerApplication - Started McpServerApplication in 0.765 seconds (process running for 0.971)
+2026-05-07 13:48:36 INFO  c.c.m.McpServerApplication - Starting McpServerApplication v1.0-SNAPSHOT using Java 21.0.10 with PID 81473 (/Users/vivekpandey/Documents/Project/twdc/Mysql_mcp_server/target/mysql-mcp-server-1.0-SNAPSHOT.jar started by vivekpandey in /Users/vivekpandey/Documents/Project/twdc/Spark-FinOps)
+2026-05-07 13:48:36 INFO  c.c.m.McpServerApplication - The following 1 profile is active: "mcp"
+2026-05-07 13:48:37 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable tools capabilities, notification: true
+2026-05-07 13:48:37 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered tools: 5
+2026-05-07 13:48:37 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable resources capabilities, notification: true
+2026-05-07 13:48:37 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable prompts capabilities, notification: true
+2026-05-07 13:48:37 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered prompts: 6
+2026-05-07 13:48:37 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable completions capabilities
+2026-05-07 13:48:37 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered completions: 6
+2026-05-07 13:48:37 INFO  i.m.server.McpAsyncServer - Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=q-chat-plugin, version=1.0.0]
+2026-05-07 13:48:37 WARN  i.m.server.McpAsyncServer - Client requested unsupported protocol version: 2025-11-25, so the server will suggest the 2024-11-05 version instead
+2026-05-07 13:48:37 INFO  c.c.m.McpServerApplication - Started McpServerApplication in 0.765 seconds (process running for 0.96)
+2026-05-07 13:48:38 INFO  c.c.m.McpServerApplication - Starting McpServerApplication v1.0-SNAPSHOT using Java 21.0.10 with PID 81496 (/Users/vivekpandey/Documents/Project/twdc/Mysql_mcp_server/target/mysql-mcp-server-1.0-SNAPSHOT.jar started by vivekpandey in /Users/vivekpandey/Documents/Project/twdc/Spark-FinOps)
+2026-05-07 13:48:38 INFO  c.c.m.McpServerApplication - The following 1 profile is active: "mcp"
+2026-05-07 13:48:38 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable tools capabilities, notification: true
+2026-05-07 13:48:38 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered tools: 5
+2026-05-07 13:48:38 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable resources capabilities, notification: true
+2026-05-07 13:48:38 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable prompts capabilities, notification: true
+2026-05-07 13:48:38 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered prompts: 6
+2026-05-07 13:48:38 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Enable completions capabilities
+2026-05-07 13:48:38 INFO  o.s.a.m.s.a.McpServerAutoConfiguration - Registered completions: 6
+2026-05-07 13:48:38 INFO  i.m.server.McpAsyncServer - Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=q-chat-plugin, version=1.0.0]
+2026-05-07 13:48:38 WARN  i.m.server.McpAsyncServer - Client requested unsupported protocol version: 2025-11-25, so the server will suggest the 2024-11-05 version instead
+2026-05-07 13:48:38 INFO  c.c.m.McpServerApplication - Started McpServerApplication in 0.833 seconds (process running for 1.164)
